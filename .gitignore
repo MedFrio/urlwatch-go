@@ -1,0 +1,5 @@
+*.exe
+*.db
+coverage.out
+.env
+.vscode/
